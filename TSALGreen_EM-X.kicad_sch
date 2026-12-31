@@ -5635,7 +5635,10 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Diode:BAT54W"
+		(symbol "Diode:BAT54J"
+			(pin_numbers
+				(hide yes)
+			)
 			(pin_names
 				(offset 1.016)
 				(hide yes)
@@ -5655,7 +5658,7 @@
 					)
 				)
 			)
-			(property "Value" "BAT54W"
+			(property "Value" "BAT54J"
 				(at 0 -2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -5665,7 +5668,7 @@
 					)
 				)
 			)
-			(property "Footprint" "Package_TO_SOT_SMD:SOT-323_SC-70"
+			(property "Footprint" "Diode_SMD:D_SOD-323F"
 				(at 0 -4.445 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -5676,7 +5679,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/BAT54W_SER.pdf"
+			(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/BAT54J.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -5687,7 +5690,7 @@
 					)
 				)
 			)
-			(property "Description" "Schottky barrier diode, SOT-323"
+			(property "Description" "30V 200mA Schottky diode, SOD-323F"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -5698,7 +5701,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "schottky diode"
+			(property "ki_keywords" "diode Schottky"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -5709,7 +5712,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "SOT?323*"
+			(property "ki_fp_filters" "D*SOD?323F*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -5720,7 +5723,7 @@
 					)
 				)
 			)
-			(symbol "BAT54W_0_1"
+			(symbol "BAT54J_0_1"
 				(polyline
 					(pts
 						(xy -1.905 0.635) (xy -1.905 1.27) (xy -1.27 1.27) (xy -1.27 -1.27) (xy -0.635 -1.27) (xy -0.635 -0.635)
@@ -5758,11 +5761,11 @@
 					)
 				)
 			)
-			(symbol "BAT54W_1_1"
+			(symbol "BAT54J_1_1"
 				(pin passive line
-					(at 3.81 0 180)
+					(at -3.81 0 0)
 					(length 2.54)
-					(name "A"
+					(name "K"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -5777,11 +5780,10 @@
 						)
 					)
 				)
-				(pin no_connect line
-					(at 0 0 90)
+				(pin passive line
+					(at 3.81 0 180)
 					(length 2.54)
-					(hide yes)
-					(name "NC"
+					(name "A"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -5789,24 +5791,6 @@
 						)
 					)
 					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -3.81 0 0)
-					(length 2.54)
-					(name "K"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -10052,12 +10036,6 @@
 		(uuid "857d0f8f-a3e9-4ed5-8b52-e1f7e2ba0bf0")
 	)
 	(junction
-		(at 241.3 215.9)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "86fcf63c-2255-48c1-a1e7-c95421343ace")
-	)
-	(junction
 		(at 312.42 87.63)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -10319,6 +10297,16 @@
 	)
 	(wire
 		(pts
+			(xy 368.3 261.62) (xy 370.84 261.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "02a81c2a-9b04-4018-900e-f47bf1358e15")
+	)
+	(wire
+		(pts
 			(xy 420.37 160.02) (xy 422.91 160.02)
 		)
 		(stroke
@@ -10409,6 +10397,16 @@
 	)
 	(wire
 		(pts
+			(xy 367.03 238.76) (xy 367.03 248.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "07c04796-e506-4f19-92b8-b89c37cebea6")
+	)
+	(wire
+		(pts
 			(xy 426.72 254) (xy 424.18 254)
 		)
 		(stroke
@@ -10426,16 +10424,6 @@
 			(type default)
 		)
 		(uuid "09114986-aa27-4dc8-914e-aa31c16805f3")
-	)
-	(wire
-		(pts
-			(xy 233.68 50.8) (xy 233.68 59.69)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "09459b63-d84a-4dc2-a46e-0fc1e3283956")
 	)
 	(wire
 		(pts
@@ -10499,6 +10487,16 @@
 	)
 	(wire
 		(pts
+			(xy 429.26 266.7) (xy 429.26 267.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0d471d34-eadc-4642-9af4-cd3e6ad5eafe")
+	)
+	(wire
+		(pts
 			(xy 374.65 144.78) (xy 374.65 148.59)
 		)
 		(stroke
@@ -10536,6 +10534,16 @@
 			(type default)
 		)
 		(uuid "0fca565c-bc4e-477a-a476-88c94679ce14")
+	)
+	(wire
+		(pts
+			(xy 370.84 245.11) (xy 370.84 246.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "117f6462-d800-439b-a3f3-e338f0bbe476")
 	)
 	(wire
 		(pts
@@ -10619,16 +10627,6 @@
 	)
 	(wire
 		(pts
-			(xy 370.84 247.65) (xy 370.84 248.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "17fa7016-861c-4376-bbaa-9dd41995a60a")
-	)
-	(wire
-		(pts
 			(xy 218.44 264.16) (xy 218.44 256.54)
 		)
 		(stroke
@@ -10639,16 +10637,6 @@
 	)
 	(wire
 		(pts
-			(xy 368.3 251.46) (xy 370.84 251.46)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1a4b2622-d852-4c50-adcb-403d4662f15d")
-	)
-	(wire
-		(pts
 			(xy 242.57 252.73) (xy 242.57 254)
 		)
 		(stroke
@@ -10656,16 +10644,6 @@
 			(type default)
 		)
 		(uuid "1b5d64c2-383d-40ef-a78e-9e8ef46f9bbe")
-	)
-	(wire
-		(pts
-			(xy 440.69 251.46) (xy 441.96 251.46)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1baad754-8288-4d15-b98b-3a33777ea128")
 	)
 	(wire
 		(pts
@@ -10689,6 +10667,26 @@
 	)
 	(wire
 		(pts
+			(xy 359.41 251.46) (xy 360.68 251.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1e4f5883-7dd1-43c8-b71f-78286cf5887d")
+	)
+	(wire
+		(pts
+			(xy 364.49 273.05) (xy 364.49 274.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1f2759e7-6b86-418b-b5ff-53504103f170")
+	)
+	(wire
+		(pts
 			(xy 269.24 85.09) (xy 271.78 85.09)
 		)
 		(stroke
@@ -10709,16 +10707,6 @@
 	)
 	(wire
 		(pts
-			(xy 436.88 251.46) (xy 436.88 259.08)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2018dad0-c14c-47f4-ae4a-b5d63effcf93")
-	)
-	(wire
-		(pts
 			(xy 328.93 107.95) (xy 328.93 109.22)
 		)
 		(stroke
@@ -10726,16 +10714,6 @@
 			(type default)
 		)
 		(uuid "204f01b5-923e-4f6e-8a6a-751c5667225f")
-	)
-	(wire
-		(pts
-			(xy 285.75 58.42) (xy 287.02 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "21c11bc6-99b4-4894-be65-d1b1f2c5314c")
 	)
 	(wire
 		(pts
@@ -10766,6 +10744,16 @@
 			(type default)
 		)
 		(uuid "22a0a13a-d2a3-47b4-9ae4-fa12211e8ad4")
+	)
+	(wire
+		(pts
+			(xy 424.18 264.16) (xy 426.72 264.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "230f16e2-b698-4642-967f-3e600fe5d2a3")
 	)
 	(wire
 		(pts
@@ -10829,13 +10817,13 @@
 	)
 	(wire
 		(pts
-			(xy 370.84 283.21) (xy 369.57 283.21)
+			(xy 367.03 279.4) (xy 367.03 280.67)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "2cb4e1c9-d905-44c1-a120-c8c40ef78558")
+		(uuid "2bf174c5-64ce-4f35-bf33-bb78ddf9aa47")
 	)
 	(wire
 		(pts
@@ -10856,6 +10844,16 @@
 			(type default)
 		)
 		(uuid "2e467323-f3b9-44b7-a62e-4e388dae7cbc")
+	)
+	(wire
+		(pts
+			(xy 424.18 269.24) (xy 425.45 269.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2e56530b-d766-42f7-8dc2-7a271fc77649")
 	)
 	(wire
 		(pts
@@ -10919,16 +10917,6 @@
 	)
 	(wire
 		(pts
-			(xy 364.49 273.05) (xy 364.49 274.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3220c975-104f-4dc7-94de-34264dab9de9")
-	)
-	(wire
-		(pts
 			(xy 265.43 39.37) (xy 265.43 35.56)
 		)
 		(stroke
@@ -10959,16 +10947,6 @@
 	)
 	(wire
 		(pts
-			(xy 340.36 50.8) (xy 340.36 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3489b887-6222-4955-a974-dbdb62ac1a96")
-	)
-	(wire
-		(pts
 			(xy 524.51 31.75) (xy 541.02 31.75)
 		)
 		(stroke
@@ -10976,36 +10954,6 @@
 			(type default)
 		)
 		(uuid "35c47fba-f65a-4eba-bae1-0617db516b51")
-	)
-	(wire
-		(pts
-			(xy 367.03 279.4) (xy 367.03 280.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "36a12e01-2fdd-4686-9055-8c6402c41e93")
-	)
-	(wire
-		(pts
-			(xy 426.72 279.4) (xy 425.45 279.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "36d6d366-11d4-421e-8bcf-d2ab16678af0")
-	)
-	(wire
-		(pts
-			(xy 287.02 50.8) (xy 287.02 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "36f55a7a-267b-4ade-bb2f-d0a521d5be6d")
 	)
 	(wire
 		(pts
@@ -11089,16 +11037,6 @@
 	)
 	(wire
 		(pts
-			(xy 231.14 59.69) (xy 233.68 59.69)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3fb115cf-fc85-4eaf-a2b5-4007898c668c")
-	)
-	(wire
-		(pts
 			(xy 66.04 119.38) (xy 66.04 134.62)
 		)
 		(stroke
@@ -11139,6 +11077,16 @@
 	)
 	(wire
 		(pts
+			(xy 425.45 279.4) (xy 426.72 279.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4439bf73-1839-42a0-b16f-f60b5fa15900")
+	)
+	(wire
+		(pts
 			(xy 415.29 172.72) (xy 416.56 172.72)
 		)
 		(stroke
@@ -11169,7 +11117,7 @@
 	)
 	(wire
 		(pts
-			(xy 241.3 215.9) (xy 241.3 232.41)
+			(xy 241.3 212.09) (xy 241.3 232.41)
 		)
 		(stroke
 			(width 0)
@@ -11206,16 +11154,6 @@
 			(type default)
 		)
 		(uuid "48bc296c-2e2a-4747-b928-60350b731015")
-	)
-	(wire
-		(pts
-			(xy 358.14 261.62) (xy 361.95 261.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4b27a45b-f8d3-474d-b522-d067c2e9d2b7")
 	)
 	(wire
 		(pts
@@ -11269,13 +11207,13 @@
 	)
 	(wire
 		(pts
-			(xy 359.41 251.46) (xy 360.68 251.46)
+			(xy 370.84 266.7) (xy 367.03 266.7)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "4e7a8b51-f105-474c-972e-b78bbd14e095")
+		(uuid "4eb8e3fd-f349-4c3d-8c9b-a5b01fb5859c")
 	)
 	(wire
 		(pts
@@ -11286,16 +11224,6 @@
 			(type default)
 		)
 		(uuid "50ad2ebd-a69b-4a51-a4e1-a143ca21a201")
-	)
-	(wire
-		(pts
-			(xy 364.49 264.16) (xy 364.49 265.43)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5179106e-65fc-4f1b-8615-06a85d2f7c19")
 	)
 	(wire
 		(pts
@@ -11329,6 +11257,16 @@
 	)
 	(wire
 		(pts
+			(xy 367.03 248.92) (xy 370.84 248.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "53d77b36-9964-437d-aac1-a0983ecdfd8a")
+	)
+	(wire
+		(pts
 			(xy 220.98 275.59) (xy 229.87 275.59)
 		)
 		(stroke
@@ -11339,13 +11277,33 @@
 	)
 	(wire
 		(pts
-			(xy 369.57 246.38) (xy 370.84 246.38)
+			(xy 425.45 269.24) (xy 425.45 270.51)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "54506f4c-ab33-4183-9150-3ad2adf7300b")
+		(uuid "54649af4-f76e-49f9-b6f6-a67ea52d8060")
+	)
+	(wire
+		(pts
+			(xy 287.02 50.8) (xy 287.02 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "54729f10-b8d2-4fac-ac2d-e3ce3c13baa7")
+	)
+	(wire
+		(pts
+			(xy 424.18 261.62) (xy 440.69 261.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "558aa183-6463-4454-8bdd-c835029b8dc1")
 	)
 	(wire
 		(pts
@@ -11356,6 +11314,16 @@
 			(type default)
 		)
 		(uuid "55ead1a2-1231-4296-9b76-04c8a708d1b6")
+	)
+	(wire
+		(pts
+			(xy 425.45 278.13) (xy 425.45 279.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "563d8fe9-2d37-4490-80e3-cf7e1455b996")
 	)
 	(wire
 		(pts
@@ -11376,26 +11344,6 @@
 			(type default)
 		)
 		(uuid "573226e6-593f-4829-9eae-7019f6a29634")
-	)
-	(wire
-		(pts
-			(xy 233.68 215.9) (xy 241.3 215.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "58540432-63f3-4fa9-bd64-3862d84150f3")
-	)
-	(wire
-		(pts
-			(xy 425.45 269.24) (xy 424.18 269.24)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "588f1492-6506-4411-a297-1f4b2b5a70ed")
 	)
 	(wire
 		(pts
@@ -11449,6 +11397,16 @@
 	)
 	(wire
 		(pts
+			(xy 368.3 251.46) (xy 370.84 251.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "61ad21c4-b311-445e-8cd2-57ebf3af2540")
+	)
+	(wire
+		(pts
 			(xy 46.99 261.62) (xy 46.99 262.89)
 		)
 		(stroke
@@ -11496,6 +11454,16 @@
 			(type default)
 		)
 		(uuid "64529d8c-3f06-40ba-9cc5-68763852056d")
+	)
+	(wire
+		(pts
+			(xy 358.14 261.62) (xy 360.68 261.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "652f5712-3f3e-4372-8e4c-a3f25fd6b596")
 	)
 	(wire
 		(pts
@@ -11549,16 +11517,6 @@
 	)
 	(wire
 		(pts
-			(xy 368.3 236.22) (xy 369.57 236.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6a35c781-c3c7-4fa7-a0f0-776eb91c5917")
-	)
-	(wire
-		(pts
 			(xy 231.14 87.63) (xy 232.41 87.63)
 		)
 		(stroke
@@ -11589,6 +11547,16 @@
 	)
 	(wire
 		(pts
+			(xy 365.76 238.76) (xy 367.03 238.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6bb1e3a5-a98e-47ab-af1b-6844cab509b0")
+	)
+	(wire
+		(pts
 			(xy 53.34 46.99) (xy 55.88 46.99)
 		)
 		(stroke
@@ -11606,16 +11574,6 @@
 			(type default)
 		)
 		(uuid "6d9afdac-6148-4837-82d0-f215b9556093")
-	)
-	(wire
-		(pts
-			(xy 370.84 269.24) (xy 370.84 275.59)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6eba8014-2d56-4bde-8923-e18f92ab714b")
 	)
 	(wire
 		(pts
@@ -11679,16 +11637,6 @@
 	)
 	(wire
 		(pts
-			(xy 339.09 58.42) (xy 340.36 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "72056e70-722f-4b3f-bdfe-76e2358856ed")
-	)
-	(wire
-		(pts
 			(xy 261.62 219.71) (xy 222.25 219.71)
 		)
 		(stroke
@@ -11696,16 +11644,6 @@
 			(type default)
 		)
 		(uuid "72151b4e-cdf6-40cb-91e2-c91f6e4a8121")
-	)
-	(wire
-		(pts
-			(xy 440.69 264.16) (xy 441.96 264.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "753a1bae-402c-4e35-b611-75837d2d15ec")
 	)
 	(wire
 		(pts
@@ -11726,6 +11664,16 @@
 			(type default)
 		)
 		(uuid "764c3828-0c5e-4562-a4b0-8672bfc0056c")
+	)
+	(wire
+		(pts
+			(xy 436.88 251.46) (xy 436.88 259.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7773ec3e-d59f-461e-bcce-5c082f4e669e")
 	)
 	(wire
 		(pts
@@ -11759,6 +11707,16 @@
 	)
 	(wire
 		(pts
+			(xy 368.3 236.22) (xy 370.84 236.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "794a5f79-f8b4-45ab-b81f-f3eeaf68ba86")
+	)
+	(wire
+		(pts
 			(xy 476.25 39.37) (xy 476.25 40.64)
 		)
 		(stroke
@@ -11769,6 +11727,16 @@
 	)
 	(wire
 		(pts
+			(xy 367.03 266.7) (xy 367.03 271.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7c2503c0-4ee5-4c01-8665-e8494f9e4884")
+	)
+	(wire
+		(pts
 			(xy 222.25 219.71) (xy 222.25 229.87)
 		)
 		(stroke
@@ -11776,16 +11744,6 @@
 			(type default)
 		)
 		(uuid "7c4d8d48-5f4c-4b2b-b6c5-6e8358165a03")
-	)
-	(wire
-		(pts
-			(xy 365.76 247.65) (xy 370.84 247.65)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7cae2bfd-17f0-448f-90c2-68d9ba523c8f")
 	)
 	(wire
 		(pts
@@ -11846,16 +11804,6 @@
 			(type default)
 		)
 		(uuid "7f28d983-d1fa-4aa2-8023-2d612a60195b")
-	)
-	(wire
-		(pts
-			(xy 425.45 269.24) (xy 425.45 271.78)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7fa3896a-25d2-46b9-b66f-33d80ebfbb3e")
 	)
 	(wire
 		(pts
@@ -11929,6 +11877,16 @@
 	)
 	(wire
 		(pts
+			(xy 340.36 50.8) (xy 340.36 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "858cb846-d510-47bf-b1ff-c94a2b5ae2d1")
+	)
+	(wire
+		(pts
 			(xy 408.94 31.75) (xy 424.18 31.75)
 		)
 		(stroke
@@ -11939,33 +11897,13 @@
 	)
 	(wire
 		(pts
-			(xy 241.3 212.09) (xy 241.3 215.9)
+			(xy 424.18 266.7) (xy 429.26 266.7)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "87c8d1e9-786a-4c44-9208-d496bb8691a8")
-	)
-	(wire
-		(pts
-			(xy 364.49 264.16) (xy 370.84 264.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "87e98257-66fd-40b7-a0b6-294495e3275d")
-	)
-	(wire
-		(pts
-			(xy 436.88 243.84) (xy 438.15 243.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8d09640b-3efe-4d41-82ed-fb532ccc7160")
+		(uuid "8cc23e0a-e374-490b-a9c6-ac54ca3b58c8")
 	)
 	(wire
 		(pts
@@ -11996,16 +11934,6 @@
 			(type default)
 		)
 		(uuid "91b1be3e-0039-4f9a-bbe4-b3867649e20e")
-	)
-	(wire
-		(pts
-			(xy 367.03 266.7) (xy 367.03 271.78)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "92772e63-0be4-4ad1-aea6-03cb00081608")
 	)
 	(wire
 		(pts
@@ -12046,6 +11974,16 @@
 			(type default)
 		)
 		(uuid "96c94dbf-904d-4b6e-9825-64b217bf809a")
+	)
+	(wire
+		(pts
+			(xy 436.88 259.08) (xy 424.18 259.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "97b44ddc-b19b-42d5-b436-37da16d8b2de")
 	)
 	(wire
 		(pts
@@ -12139,6 +12077,16 @@
 	)
 	(wire
 		(pts
+			(xy 367.03 280.67) (xy 365.76 280.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9d37ebc1-14a2-4380-b153-cf5b8595c0f2")
+	)
+	(wire
+		(pts
 			(xy 408.94 109.22) (xy 424.18 109.22)
 		)
 		(stroke
@@ -12149,16 +12097,6 @@
 	)
 	(wire
 		(pts
-			(xy 440.69 259.08) (xy 440.69 261.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9dce46a4-c536-436f-b4a8-7ad11a6ec097")
-	)
-	(wire
-		(pts
 			(xy 368.3 120.65) (xy 370.84 120.65)
 		)
 		(stroke
@@ -12166,26 +12104,6 @@
 			(type default)
 		)
 		(uuid "a0349830-1c1d-4972-84e1-c4a565d7c728")
-	)
-	(wire
-		(pts
-			(xy 365.76 238.76) (xy 365.76 240.03)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a163099c-7f6f-44de-a02d-6896d86c5a33")
-	)
-	(wire
-		(pts
-			(xy 367.03 280.67) (xy 365.76 280.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a2a451a0-fa4f-44b9-8484-96dcba06380d")
 	)
 	(wire
 		(pts
@@ -12246,16 +12164,6 @@
 			(type default)
 		)
 		(uuid "a648772d-4e6a-42dc-b5f9-a13842fa0d89")
-	)
-	(wire
-		(pts
-			(xy 424.18 264.16) (xy 433.07 264.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a6716f46-dca1-4df2-8ad1-7f518671a0c9")
 	)
 	(wire
 		(pts
@@ -12439,6 +12347,16 @@
 	)
 	(wire
 		(pts
+			(xy 233.68 50.8) (xy 233.68 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b87cbcfd-36d1-4c17-961d-3edbf5e8660b")
+	)
+	(wire
+		(pts
 			(xy 509.27 39.37) (xy 509.27 40.64)
 		)
 		(stroke
@@ -12449,16 +12367,6 @@
 	)
 	(wire
 		(pts
-			(xy 440.69 261.62) (xy 424.18 261.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b959b50e-9603-4e47-bbbc-2286fd95abbe")
-	)
-	(wire
-		(pts
 			(xy 226.06 111.76) (xy 226.06 119.38)
 		)
 		(stroke
@@ -12466,6 +12374,16 @@
 			(type default)
 		)
 		(uuid "b9a1f514-34d9-4135-8d80-8990e50a0fdb")
+	)
+	(wire
+		(pts
+			(xy 436.88 243.84) (xy 438.15 243.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ba34a5db-a137-4124-9a08-35b2fb7a5792")
 	)
 	(wire
 		(pts
@@ -12486,16 +12404,6 @@
 			(type default)
 		)
 		(uuid "baff08e7-782a-4841-b25c-3ea7fb07bd31")
-	)
-	(wire
-		(pts
-			(xy 369.57 261.62) (xy 370.84 261.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bbaf0d2d-b285-453f-abb0-5a9b164ff625")
 	)
 	(wire
 		(pts
@@ -12529,6 +12437,16 @@
 	)
 	(wire
 		(pts
+			(xy 370.84 279.4) (xy 370.84 283.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bf487883-2a23-4780-8495-ae52befb6894")
+	)
+	(wire
+		(pts
 			(xy 236.22 119.38) (xy 237.49 119.38)
 		)
 		(stroke
@@ -12549,13 +12467,13 @@
 	)
 	(wire
 		(pts
-			(xy 434.34 275.59) (xy 434.34 274.32)
+			(xy 370.84 283.21) (xy 369.57 283.21)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c20f164e-ce99-404f-8e03-2e53616a5e19")
+		(uuid "c1d69c36-fe17-4c14-9b16-620cea6318be")
 	)
 	(wire
 		(pts
@@ -12629,6 +12547,16 @@
 	)
 	(wire
 		(pts
+			(xy 370.84 236.22) (xy 370.84 237.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c74fe3f6-e64b-4ae5-ba1f-448549e23b56")
+	)
+	(wire
+		(pts
 			(xy 458.47 31.75) (xy 476.25 31.75)
 		)
 		(stroke
@@ -12639,6 +12567,16 @@
 	)
 	(wire
 		(pts
+			(xy 370.84 269.24) (xy 370.84 271.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ca9cce4f-0920-41d6-92f1-9cdd234d1689")
+	)
+	(wire
+		(pts
 			(xy 68.58 49.53) (xy 71.12 49.53)
 		)
 		(stroke
@@ -12646,6 +12584,16 @@
 			(type default)
 		)
 		(uuid "cab10a89-5b67-49d6-b67e-49bd54adf6be")
+	)
+	(wire
+		(pts
+			(xy 441.96 251.46) (xy 440.69 251.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "caec4b18-bff4-476c-a8b9-637b0da4a3d3")
 	)
 	(wire
 		(pts
@@ -12689,6 +12637,16 @@
 	)
 	(wire
 		(pts
+			(xy 434.34 264.16) (xy 441.96 264.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d04db81f-ce9f-42c1-8b1d-dc55bb2560a8")
+	)
+	(wire
+		(pts
 			(xy 139.7 55.88) (xy 138.43 55.88)
 		)
 		(stroke
@@ -12719,13 +12677,13 @@
 	)
 	(wire
 		(pts
-			(xy 436.88 259.08) (xy 424.18 259.08)
+			(xy 440.69 261.62) (xy 440.69 260.35)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "d15fbcbd-369d-4122-9d26-8e870ad18ef2")
+		(uuid "d244130d-1364-48bc-a877-2f97e601ca20")
 	)
 	(wire
 		(pts
@@ -12929,6 +12887,16 @@
 	)
 	(wire
 		(pts
+			(xy 364.49 264.16) (xy 364.49 265.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e5f9e892-e675-4bf4-bb2a-a14fdfeee35c")
+	)
+	(wire
+		(pts
 			(xy 363.22 165.1) (xy 363.22 167.64)
 		)
 		(stroke
@@ -13009,16 +12977,6 @@
 	)
 	(wire
 		(pts
-			(xy 434.34 266.7) (xy 424.18 266.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ec10ee2d-1398-4618-8c6c-c5e472fcd472")
-	)
-	(wire
-		(pts
 			(xy 378.46 163.83) (xy 378.46 171.45)
 		)
 		(stroke
@@ -13036,26 +12994,6 @@
 			(type default)
 		)
 		(uuid "ed24231c-a8d8-4ff8-8948-be2b2cde7d57")
-	)
-	(wire
-		(pts
-			(xy 367.03 266.7) (xy 370.84 266.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ed41d380-f38d-451c-9b67-20dcaf4cf693")
-	)
-	(wire
-		(pts
-			(xy 434.34 275.59) (xy 435.61 275.59)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ef545f58-b74f-41c8-bad4-7c3b4e6fb5ee")
 	)
 	(wire
 		(pts
@@ -13169,6 +13107,16 @@
 	)
 	(wire
 		(pts
+			(xy 429.26 275.59) (xy 435.61 275.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f2a7f09d-160f-41e3-b288-634f37418ed2")
+	)
+	(wire
+		(pts
 			(xy 127 133.35) (xy 121.92 133.35)
 		)
 		(stroke
@@ -13199,16 +13147,6 @@
 	)
 	(wire
 		(pts
-			(xy 369.57 236.22) (xy 369.57 246.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f3c63d46-792c-42ed-8793-cd8bf3fd82cf")
-	)
-	(wire
-		(pts
 			(xy 424.18 248.92) (xy 426.72 248.92)
 		)
 		(stroke
@@ -13236,6 +13174,26 @@
 			(type default)
 		)
 		(uuid "f6da0071-dd6b-40c1-9f72-bb05d1d881e8")
+	)
+	(wire
+		(pts
+			(xy 370.84 264.16) (xy 364.49 264.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f8716d41-7439-44be-8b83-29ad5dec467e")
+	)
+	(wire
+		(pts
+			(xy 440.69 251.46) (xy 440.69 252.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f8becbb6-cb0f-482d-9416-52242822726d")
 	)
 	(wire
 		(pts
@@ -18399,83 +18357,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 233.68 215.9 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "08f41234-62da-4a88-b7c8-ae7a23ba0397")
-		(property "Reference" "TP15"
-			(at 230.378 210.82 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "TestPoint"
-			(at 230.378 213.36 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at 233.68 210.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 233.68 210.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 233.68 215.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "92cbfb94-9a56-4378-a976-2bf4f819044d")
-		)
-		(instances
-			(project "TSALGreen_EM-X"
-				(path "/0ab75c7e-3e38-4ce1-bd0b-b6dba9ba9ceb"
-					(reference "TP15")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R")
 		(at 100.33 236.22 90)
 		(unit 1)
@@ -20627,90 +20508,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Diode:BAT54W")
-		(at 436.88 247.65 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "2189c440-d331-42f4-af4b-6e1211fe94ba")
-		(property "Reference" "D31"
-			(at 439.42 246.6974 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "BAT54W"
-			(at 439.42 249.2374 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-323_SC-70"
-			(at 441.325 247.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/BAT54W_SER.pdf"
-			(at 436.88 247.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Schottky barrier diode, SOT-323"
-			(at 436.88 247.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c9107d83-9239-447b-b570-b2d6ac68c89a")
-		)
-		(pin "3"
-			(uuid "83f36445-dba3-4ef2-ad36-87e2e2fc31c2")
-		)
-		(pin "2"
-			(uuid "42c48365-58c0-4c82-ac2e-542e34a23411")
-		)
-		(instances
-			(project "TSALGreen_EM-X"
-				(path "/0ab75c7e-3e38-4ce1-bd0b-b6dba9ba9ceb"
-					(reference "D31")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Diode:SMAJ5.0A")
 		(at 382.27 180.34 0)
 		(unit 1)
@@ -21220,6 +21017,88 @@
 		)
 	)
 	(symbol
+		(lib_id "Diode:BAT54J")
+		(at 425.45 274.32 90)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "24db53b0-e3aa-4f41-b0ac-f1b8ea0c6130")
+		(property "Reference" "D27"
+			(at 422.91 272.7324 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "BAT54J"
+			(at 422.91 275.2724 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-523"
+			(at 429.895 274.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/BAT54J.pdf"
+			(at 425.45 274.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "30V 200mA Schottky diode, SOD-323F"
+			(at 425.45 274.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "621108a3-1845-4e96-914a-f514f2827a6c")
+		)
+		(pin "2"
+			(uuid "f7389cbf-d700-4ef8-8eed-aa2b97cfb1be")
+		)
+		(instances
+			(project "TSALGreen_EM-X"
+				(path "/0ab75c7e-3e38-4ce1-bd0b-b6dba9ba9ceb"
+					(reference "D27")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:LED")
 		(at 495.3 213.36 180)
 		(unit 1)
@@ -21624,6 +21503,88 @@
 			(project "TSALGreen_EM-X"
 				(path "/0ab75c7e-3e38-4ce1-bd0b-b6dba9ba9ceb"
 					(reference "#PWR0201")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Diode:BAT54J")
+		(at 436.88 247.65 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "288c530a-aa4f-4f9d-a3c0-dcb44e7aef5a")
+		(property "Reference" "D31"
+			(at 439.42 246.6974 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "BAT54J"
+			(at 439.42 249.2374 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-523"
+			(at 441.325 247.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/BAT54J.pdf"
+			(at 436.88 247.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "30V 200mA Schottky diode, SOD-323F"
+			(at 436.88 247.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a53ae041-d405-4290-8b21-c69fc5595739")
+		)
+		(pin "2"
+			(uuid "43773380-bf12-4673-a75e-6558c511bd96")
+		)
+		(instances
+			(project "TSALGreen_EM-X"
+				(path "/0ab75c7e-3e38-4ce1-bd0b-b6dba9ba9ceb"
+					(reference "D31")
 					(unit 1)
 				)
 			)
@@ -22370,111 +22331,34 @@
 			)
 		)
 		(pin "2"
-			(uuid "b37560e9-ff1e-49c4-85b7-45044ffd25ff")
+			(uuid "b37560e9-ff1e-49c4-85b7-45044ffd2600")
 		)
 		(pin "7"
-			(uuid "1356f8af-cc14-4e08-9c93-ecd73710e697")
+			(uuid "1356f8af-cc14-4e08-9c93-ecd73710e698")
 		)
 		(pin "1"
-			(uuid "e4ae8a10-9292-46df-9a1e-191dfd032d41")
+			(uuid "e4ae8a10-9292-46df-9a1e-191dfd032d42")
 		)
 		(pin "4"
-			(uuid "371c36f2-e8fb-48e5-b81a-611d9908aa0b")
+			(uuid "371c36f2-e8fb-48e5-b81a-611d9908aa0c")
 		)
 		(pin "3"
-			(uuid "f3d44c60-ec26-4380-a286-98d65b671330")
+			(uuid "f3d44c60-ec26-4380-a286-98d65b671331")
 		)
 		(pin "6"
-			(uuid "b753bbdc-0298-4e90-b77f-1a069169baa8")
+			(uuid "b753bbdc-0298-4e90-b77f-1a069169baa9")
 		)
 		(pin "5"
-			(uuid "2da69ae9-9fb8-48bc-b1a6-217da243178f")
+			(uuid "2da69ae9-9fb8-48bc-b1a6-217da2431790")
 		)
 		(pin "8"
-			(uuid "d1e9e2a9-a54f-4ba7-a88e-dc1ffeb0b66f")
+			(uuid "d1e9e2a9-a54f-4ba7-a88e-dc1ffeb0b670")
 		)
 		(instances
 			(project "TSALGreen_EM-X"
 				(path "/0ab75c7e-3e38-4ce1-bd0b-b6dba9ba9ceb"
 					(reference "U10")
 					(unit 2)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 339.09 58.42 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "342d8157-0d32-49cb-88b7-c4d686802bab")
-		(property "Reference" "TP7"
-			(at 335.788 53.34 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "TestPoint"
-			(at 335.788 55.88 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at 339.09 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 339.09 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 339.09 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f0df9918-f96b-420d-a482-2e3a24d42c57")
-		)
-		(instances
-			(project "TSALGreen_EM-X"
-				(path "/0ab75c7e-3e38-4ce1-bd0b-b6dba9ba9ceb"
-					(reference "TP7")
-					(unit 1)
 				)
 			)
 		)
@@ -22839,83 +22723,6 @@
 			(project "TSALGreen_EM-X"
 				(path "/0ab75c7e-3e38-4ce1-bd0b-b6dba9ba9ceb"
 					(reference "R47")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 285.75 58.42 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "37fe4f70-e8aa-4a69-97c9-f350a18f6f83")
-		(property "Reference" "TP6"
-			(at 282.448 53.34 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "TestPoint"
-			(at 282.448 55.88 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at 285.75 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 285.75 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 285.75 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d0cd5dbe-174c-4988-b226-788e3de53440")
-		)
-		(instances
-			(project "TSALGreen_EM-X"
-				(path "/0ab75c7e-3e38-4ce1-bd0b-b6dba9ba9ceb"
-					(reference "TP6")
 					(unit 1)
 				)
 			)
@@ -24514,110 +24321,33 @@
 			)
 		)
 		(pin "2"
-			(uuid "b37560e9-ff1e-49c4-85b7-45044ffd25ff")
+			(uuid "b37560e9-ff1e-49c4-85b7-45044ffd2601")
 		)
 		(pin "7"
-			(uuid "1356f8af-cc14-4e08-9c93-ecd73710e697")
+			(uuid "1356f8af-cc14-4e08-9c93-ecd73710e699")
 		)
 		(pin "1"
-			(uuid "e4ae8a10-9292-46df-9a1e-191dfd032d41")
+			(uuid "e4ae8a10-9292-46df-9a1e-191dfd032d43")
 		)
 		(pin "4"
-			(uuid "371c36f2-e8fb-48e5-b81a-611d9908aa0b")
+			(uuid "371c36f2-e8fb-48e5-b81a-611d9908aa0d")
 		)
 		(pin "3"
-			(uuid "f3d44c60-ec26-4380-a286-98d65b671330")
+			(uuid "f3d44c60-ec26-4380-a286-98d65b671332")
 		)
 		(pin "6"
-			(uuid "b753bbdc-0298-4e90-b77f-1a069169baa8")
+			(uuid "b753bbdc-0298-4e90-b77f-1a069169baaa")
 		)
 		(pin "5"
-			(uuid "2da69ae9-9fb8-48bc-b1a6-217da243178f")
+			(uuid "2da69ae9-9fb8-48bc-b1a6-217da2431791")
 		)
 		(pin "8"
-			(uuid "d1e9e2a9-a54f-4ba7-a88e-dc1ffeb0b66f")
+			(uuid "d1e9e2a9-a54f-4ba7-a88e-dc1ffeb0b671")
 		)
 		(instances
 			(project "TSALGreen_EM-X"
 				(path "/0ab75c7e-3e38-4ce1-bd0b-b6dba9ba9ceb"
 					(reference "U10")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 231.14 59.69 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "50744880-50a2-4db4-a50c-007e5d90b845")
-		(property "Reference" "TP8"
-			(at 227.838 54.61 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "TestPoint"
-			(at 227.838 57.15 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at 231.14 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 231.14 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 231.14 59.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "55c3bb94-6cab-4579-a20b-fa51f42416ca")
-		)
-		(instances
-			(project "TSALGreen_EM-X"
-				(path "/0ab75c7e-3e38-4ce1-bd0b-b6dba9ba9ceb"
-					(reference "TP8")
 					(unit 1)
 				)
 			)
@@ -27604,91 +27334,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Diode:BAT54W")
-		(at 434.34 270.51 90)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "6eb6ebbd-5df4-49cd-9595-ceb37db26004")
-		(property "Reference" "D35"
-			(at 435.61 272.288 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "BAT54W"
-			(at 435.61 270.51 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-323_SC-70"
-			(at 438.785 270.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/BAT54W_SER.pdf"
-			(at 434.34 270.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Schottky barrier diode, SOT-323"
-			(at 434.34 270.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "66055002-ab75-4269-bee2-2bdff0b8502f")
-		)
-		(pin "3"
-			(uuid "b687515f-3939-4e2f-8df7-76551cad4ffa")
-		)
-		(pin "2"
-			(uuid "52484d78-1fe4-47df-b218-8d6b3cac3b48")
-		)
-		(instances
-			(project "TSALGreen_EM-X"
-				(path "/0ab75c7e-3e38-4ce1-bd0b-b6dba9ba9ceb"
-					(reference "D35")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Transistor_FET:2N7002")
 		(at 504.19 198.12 90)
 		(unit 1)
@@ -29717,91 +29362,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Diode:BAT54W")
-		(at 370.84 279.4 90)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "84c88d5a-0c6e-4d6f-b763-6afec3305e2f")
-		(property "Reference" "D37"
-			(at 373.38 280.3526 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "BAT54W"
-			(at 373.38 277.8126 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-323_SC-70"
-			(at 375.285 279.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/BAT54W_SER.pdf"
-			(at 370.84 279.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Schottky barrier diode, SOT-323"
-			(at 370.84 279.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7a0aba07-d17d-408e-8f52-0322de8a803e")
-		)
-		(pin "3"
-			(uuid "1ee67fb8-dddd-4ffe-855c-a0dc759575bc")
-		)
-		(pin "2"
-			(uuid "7636eac7-ec00-46dc-81f2-c187b59dbabf")
-		)
-		(instances
-			(project "TSALGreen_EM-X"
-				(path "/0ab75c7e-3e38-4ce1-bd0b-b6dba9ba9ceb"
-					(reference "D37")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 231.14 35.56 180)
 		(unit 1)
@@ -29874,91 +29434,6 @@
 			(project "TSALGreen_EM-X"
 				(path "/0ab75c7e-3e38-4ce1-bd0b-b6dba9ba9ceb"
 					(reference "#PWR0172")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Diode:BAT54W")
-		(at 425.45 275.59 90)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "86fa6f4c-88ba-439e-82d4-6ad959c450a7")
-		(property "Reference" "D34"
-			(at 426.72 277.368 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "BAT54W"
-			(at 426.72 275.59 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-323_SC-70"
-			(at 429.895 275.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/BAT54W_SER.pdf"
-			(at 425.45 275.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Schottky barrier diode, SOT-323"
-			(at 425.45 275.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f74bde53-7c6e-4e16-96b8-b00925a9b0aa")
-		)
-		(pin "3"
-			(uuid "4ea99f91-0e1d-42c7-bd21-bc3623069dea")
-		)
-		(pin "2"
-			(uuid "7402b127-d3f3-43ba-ab16-098dedc2acd0")
-		)
-		(instances
-			(project "TSALGreen_EM-X"
-				(path "/0ab75c7e-3e38-4ce1-bd0b-b6dba9ba9ceb"
-					(reference "D34")
 					(unit 1)
 				)
 			)
@@ -30153,6 +29628,87 @@
 			(project "TSALGreen_EM-X"
 				(path "/0ab75c7e-3e38-4ce1-bd0b-b6dba9ba9ceb"
 					(reference "#PWR0231")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Diode:BAT54J")
+		(at 367.03 275.59 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "88b5ee22-6d1d-4dc2-a864-ffe79e64a868")
+		(property "Reference" "D35"
+			(at 364.744 278.638 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "BAT54J"
+			(at 364.998 276.86 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-523"
+			(at 362.585 275.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/BAT54J.pdf"
+			(at 367.03 275.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "30V 200mA Schottky diode, SOD-323F"
+			(at 367.03 275.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f65e9ba8-7fc0-4d67-adb2-cc0515ed58f5")
+		)
+		(pin "2"
+			(uuid "bc4793bf-eaa4-4657-b492-9a976c13461b")
+		)
+		(instances
+			(project "TSALGreen_EM-X"
+				(path "/0ab75c7e-3e38-4ce1-bd0b-b6dba9ba9ceb"
+					(reference "D35")
 					(unit 1)
 				)
 			)
@@ -31397,90 +30953,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Diode:BAT54W")
-		(at 440.69 255.27 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "8f6cd519-f91c-4fdf-b1bf-c387342f97b7")
-		(property "Reference" "D32"
-			(at 443.23 254.3174 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "BAT54W"
-			(at 443.23 256.8574 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-323_SC-70"
-			(at 445.135 255.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/BAT54W_SER.pdf"
-			(at 440.69 255.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Schottky barrier diode, SOT-323"
-			(at 440.69 255.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "724a83fc-c71b-4bd1-8a4b-425acfac6ed3")
-		)
-		(pin "3"
-			(uuid "6053dae2-c22f-4b1d-bda9-e9a609183c03")
-		)
-		(pin "2"
-			(uuid "9d502a2b-bcf6-49fd-8a86-3d59e312c8c1")
-		)
-		(instances
-			(project "TSALGreen_EM-X"
-				(path "/0ab75c7e-3e38-4ce1-bd0b-b6dba9ba9ceb"
-					(reference "D32")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R")
 		(at 137.16 195.58 0)
 		(unit 1)
@@ -31557,6 +31029,87 @@
 			(project "TSALGreen_EM-X"
 				(path "/0ab75c7e-3e38-4ce1-bd0b-b6dba9ba9ceb"
 					(reference "R15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Diode:BAT54J")
+		(at 364.49 269.24 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "934c5a91-baba-4abf-89d5-3058b6257d3c")
+		(property "Reference" "D34"
+			(at 362.204 271.78 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "BAT54J"
+			(at 362.204 269.748 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-523"
+			(at 360.045 269.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/BAT54J.pdf"
+			(at 364.49 269.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "30V 200mA Schottky diode, SOD-323F"
+			(at 364.49 269.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1e7a648c-11b7-4ec2-b8d8-7458264f053f")
+		)
+		(pin "2"
+			(uuid "dbc9e67b-a4d2-4ea2-a506-3a0990116701")
+		)
+		(instances
+			(project "TSALGreen_EM-X"
+				(path "/0ab75c7e-3e38-4ce1-bd0b-b6dba9ba9ceb"
+					(reference "D34")
 					(unit 1)
 				)
 			)
@@ -32388,9 +31941,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Diode:BAT54W")
-		(at 365.76 243.84 270)
-		(mirror x)
+		(lib_id "Diode:BAT54J")
+		(at 370.84 275.59 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -32398,31 +31950,32 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "9f5f2d5f-3a8c-4552-879d-a74e172d8df3")
-		(property "Reference" "D27"
-			(at 363.22 242.8874 90)
+		(fields_autoplaced yes)
+		(uuid "9ff36f06-da3f-4e99-8a64-d894c460394a")
+		(property "Reference" "D32"
+			(at 373.38 274.0024 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
-		(property "Value" "BAT54W"
-			(at 363.22 245.4274 90)
+		(property "Value" "BAT54J"
+			(at 373.38 276.5424 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-323_SC-70"
-			(at 361.315 243.84 0)
+		(property "Footprint" "Diode_SMD:D_SOD-523"
+			(at 366.395 275.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32432,8 +31985,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/BAT54W_SER.pdf"
-			(at 365.76 243.84 0)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/BAT54J.pdf"
+			(at 370.84 275.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32443,8 +31996,8 @@
 				)
 			)
 		)
-		(property "Description" "Schottky barrier diode, SOT-323"
-			(at 365.76 243.84 0)
+		(property "Description" "30V 200mA Schottky diode, SOD-323F"
+			(at 370.84 275.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32455,18 +32008,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "edbb597b-5d83-4bfa-ad77-b7862d664616")
-		)
-		(pin "3"
-			(uuid "5b0b756a-7dda-4fab-ac63-2c362c73500f")
+			(uuid "0cfb4d7c-7406-492d-859e-8e7b4f36f7a9")
 		)
 		(pin "2"
-			(uuid "7e24fbcf-f1f9-4f1e-9c21-ab395a2bae47")
+			(uuid "f68fc05f-e360-40c7-b48b-be4e9ba0b9b0")
 		)
 		(instances
 			(project "TSALGreen_EM-X"
 				(path "/0ab75c7e-3e38-4ce1-bd0b-b6dba9ba9ceb"
-					(reference "D27")
+					(reference "D32")
 					(unit 1)
 				)
 			)
@@ -32876,8 +32426,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Diode:BAT54W")
-		(at 365.76 261.62 180)
+		(lib_id "Diode:BAT54J")
+		(at 370.84 241.3 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -32885,9 +32435,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "a27d170d-5bae-43bd-9ce5-fadab4102686")
-		(property "Reference" "D29"
-			(at 356.362 265.43 0)
+		(uuid "a2ff3a3e-2a14-40a4-9a22-c62cbbee1949")
+		(property "Reference" "D37"
+			(at 373.126 238.252 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -32897,8 +32447,8 @@
 				(justify right)
 			)
 		)
-		(property "Value" "BAT54W"
-			(at 356.616 263.906 0)
+		(property "Value" "BAT54J"
+			(at 373.126 240.792 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -32908,8 +32458,8 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-323_SC-70"
-			(at 365.76 257.175 0)
+		(property "Footprint" "Diode_SMD:D_SOD-523"
+			(at 375.285 241.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32919,8 +32469,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/BAT54W_SER.pdf"
-			(at 365.76 261.62 0)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/BAT54J.pdf"
+			(at 370.84 241.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32930,8 +32480,8 @@
 				)
 			)
 		)
-		(property "Description" "Schottky barrier diode, SOT-323"
-			(at 365.76 261.62 0)
+		(property "Description" "30V 200mA Schottky diode, SOD-323F"
+			(at 370.84 241.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32942,18 +32492,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "c1d0cdf3-b08e-4ed6-861b-e22ee0a9cc83")
-		)
-		(pin "3"
-			(uuid "0771211a-e75b-41a5-922b-4eb0e87a0301")
+			(uuid "e6ff3063-2517-4d9d-92e7-a2738c80c413")
 		)
 		(pin "2"
-			(uuid "db322225-9191-4500-9d6f-339dd93203a7")
+			(uuid "4fde0efa-081a-4cd0-b9a4-bf5bf2b91f11")
 		)
 		(instances
 			(project "TSALGreen_EM-X"
 				(path "/0ab75c7e-3e38-4ce1-bd0b-b6dba9ba9ceb"
-					(reference "D29")
+					(reference "D37")
 					(unit 1)
 				)
 			)
@@ -33543,7 +33090,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_Molex:Molex_Nano-Fit_105310-xx06_2x03_P2.50mm_Vertical"
+		(property "Footprint" "Connector_PinSocket_1.27mm:PinSocket_2x03_P1.27mm_Vertical_SMD"
 			(at 328.93 297.18 0)
 			(hide yes)
 			(show_name no)
@@ -37283,90 +36830,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Diode:BAT54W")
-		(at 367.03 275.59 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "c4cd7b14-92df-4e31-a4e6-e171119ace3e")
-		(property "Reference" "D33"
-			(at 364.236 278.638 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "BAT54W"
-			(at 364.236 276.86 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-323_SC-70"
-			(at 362.585 275.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/BAT54W_SER.pdf"
-			(at 367.03 275.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Schottky barrier diode, SOT-323"
-			(at 367.03 275.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d5a9386f-7498-4d5c-b972-9ac8c9cd8535")
-		)
-		(pin "3"
-			(uuid "70dc2f18-12db-460c-89bd-99bd14511a18")
-		)
-		(pin "2"
-			(uuid "36ddd568-39ac-45b5-bf9f-a73593772b07")
-		)
-		(instances
-			(project "TSALGreen_EM-X"
-				(path "/0ab75c7e-3e38-4ce1-bd0b-b6dba9ba9ceb"
-					(reference "D33")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Connector_Generic:Conn_02x02_Top_Bottom")
 		(at 435.61 308.61 0)
 		(unit 1)
@@ -37527,6 +36990,88 @@
 			(project "TSALGreen_EM-X"
 				(path "/0ab75c7e-3e38-4ce1-bd0b-b6dba9ba9ceb"
 					(reference "R8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Diode:BAT54J")
+		(at 440.69 256.54 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c7d4aa49-43dc-49e3-b699-075b54f2214a")
+		(property "Reference" "D30"
+			(at 443.23 255.5874 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "BAT54J"
+			(at 443.23 258.1274 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-523"
+			(at 445.135 256.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/BAT54J.pdf"
+			(at 440.69 256.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "30V 200mA Schottky diode, SOD-323F"
+			(at 440.69 256.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2a4105c9-9990-4f66-ad2f-39c0e4c17194")
+		)
+		(pin "2"
+			(uuid "36ccd4a8-6208-490a-9cf6-ec717da82fbe")
+		)
+		(instances
+			(project "TSALGreen_EM-X"
+				(path "/0ab75c7e-3e38-4ce1-bd0b-b6dba9ba9ceb"
+					(reference "D30")
 					(unit 1)
 				)
 			)
@@ -38137,6 +37682,88 @@
 		)
 	)
 	(symbol
+		(lib_id "Diode:BAT54J")
+		(at 429.26 271.78 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "cdb5c88f-b1c3-4234-ba6b-ff34d76923e3")
+		(property "Reference" "D28"
+			(at 431.8 270.1924 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "BAT54J"
+			(at 431.8 272.7324 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-523"
+			(at 424.815 271.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/BAT54J.pdf"
+			(at 429.26 271.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "30V 200mA Schottky diode, SOD-323F"
+			(at 429.26 271.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9160b8fa-9a39-4aa0-a064-1e9b187d5965")
+		)
+		(pin "2"
+			(uuid "5610f5d3-6c14-4ed6-bb4b-80eb142ae869")
+		)
+		(instances
+			(project "TSALGreen_EM-X"
+				(path "/0ab75c7e-3e38-4ce1-bd0b-b6dba9ba9ceb"
+					(reference "D28")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 541.02 35.56 0)
 		(unit 1)
@@ -38212,6 +37839,87 @@
 			(project "TSALGreen_EM-X"
 				(path "/0ab75c7e-3e38-4ce1-bd0b-b6dba9ba9ceb"
 					(reference "C6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Diode:BAT54J")
+		(at 364.49 251.46 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ce4b6db8-5448-4acf-810a-4bc67e30a095")
+		(property "Reference" "D36"
+			(at 354.33 246.38 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "BAT54J"
+			(at 354.33 248.92 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-523"
+			(at 364.49 247.015 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/BAT54J.pdf"
+			(at 364.49 251.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "30V 200mA Schottky diode, SOD-323F"
+			(at 364.49 251.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fd1f04e4-4a5a-4990-a809-92f4790013ba")
+		)
+		(pin "2"
+			(uuid "f9a5046b-76b1-4fa2-bcae-d10fee7e82eb")
+		)
+		(instances
+			(project "TSALGreen_EM-X"
+				(path "/0ab75c7e-3e38-4ce1-bd0b-b6dba9ba9ceb"
+					(reference "D36")
 					(unit 1)
 				)
 			)
@@ -39037,28 +38745,28 @@
 			)
 		)
 		(pin "4"
-			(uuid "d0012586-b91b-4fc3-8d77-eceb2ab86778")
+			(uuid "d0012586-b91b-4fc3-8d77-eceb2ab86779")
 		)
 		(pin "6"
-			(uuid "69d4a987-5956-4ed7-9d63-f9b9e0c0e0a3")
+			(uuid "69d4a987-5956-4ed7-9d63-f9b9e0c0e0a4")
 		)
 		(pin "7"
-			(uuid "75b6e7dc-5e38-4f3e-874a-1711c0a57927")
+			(uuid "75b6e7dc-5e38-4f3e-874a-1711c0a57928")
 		)
 		(pin "3"
-			(uuid "754ff607-210b-4f45-879e-9ca8401d33e6")
+			(uuid "754ff607-210b-4f45-879e-9ca8401d33e7")
 		)
 		(pin "5"
-			(uuid "68d85776-9340-43a5-bd25-6057ac82f330")
+			(uuid "68d85776-9340-43a5-bd25-6057ac82f331")
 		)
 		(pin "2"
-			(uuid "d8a59c63-e52e-47ee-8ca3-66f2044d40da")
+			(uuid "d8a59c63-e52e-47ee-8ca3-66f2044d40db")
 		)
 		(pin "8"
-			(uuid "e7e8bc04-7e25-4fc6-82b0-8c2bf4507da2")
+			(uuid "e7e8bc04-7e25-4fc6-82b0-8c2bf4507da3")
 		)
 		(pin "1"
-			(uuid "ca41f0a4-e6c5-4634-a5dc-657b17c04e6f")
+			(uuid "ca41f0a4-e6c5-4634-a5dc-657b17c04e70")
 		)
 		(instances
 			(project "TSALGreen_EM-X"
@@ -40150,8 +39858,9 @@
 		)
 	)
 	(symbol
-		(lib_id "Diode:BAT54W")
-		(at 364.49 269.24 270)
+		(lib_id "Diode:BAT54J")
+		(at 430.53 264.16 0)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -40159,31 +39868,29 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "da99d012-71e1-4d5f-aed2-c8616caa2771")
-		(property "Reference" "D30"
-			(at 361.95 270.1926 90)
+		(uuid "dc80b4cb-4fb1-4a1b-a0fd-099b6fc072ee")
+		(property "Reference" "D29"
+			(at 436.626 268.224 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
-		(property "Value" "BAT54W"
-			(at 361.95 267.6526 90)
+		(property "Value" "BAT54J"
+			(at 436.626 265.684 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-323_SC-70"
-			(at 360.045 269.24 0)
+		(property "Footprint" "Diode_SMD:D_SOD-523"
+			(at 430.53 259.715 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40193,8 +39900,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/BAT54W_SER.pdf"
-			(at 364.49 269.24 0)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/BAT54J.pdf"
+			(at 430.53 264.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40204,8 +39911,8 @@
 				)
 			)
 		)
-		(property "Description" "Schottky barrier diode, SOT-323"
-			(at 364.49 269.24 0)
+		(property "Description" "30V 200mA Schottky diode, SOD-323F"
+			(at 430.53 264.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40216,18 +39923,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "6ad15e9a-4d50-4318-85fe-1194395d3b53")
-		)
-		(pin "3"
-			(uuid "6af7dbc4-b8c2-4e98-ab91-d1729890b688")
+			(uuid "6b8d5d21-9816-42a6-8ae9-42576bb3c71d")
 		)
 		(pin "2"
-			(uuid "7c60e493-8b76-4ea5-9929-288df4124485")
+			(uuid "971ece6c-245c-4bdb-b426-033ecea44508")
 		)
 		(instances
 			(project "TSALGreen_EM-X"
 				(path "/0ab75c7e-3e38-4ce1-bd0b-b6dba9ba9ceb"
-					(reference "D30")
+					(reference "D29")
 					(unit 1)
 				)
 			)
@@ -40714,6 +40418,86 @@
 		)
 	)
 	(symbol
+		(lib_id "Diode:BAT54J")
+		(at 364.49 261.62 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e50da537-5cea-4fad-a478-94d6426175da")
+		(property "Reference" "D33"
+			(at 359.41 266.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "BAT54J"
+			(at 359.41 264.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-523"
+			(at 364.49 266.065 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/BAT54J.pdf"
+			(at 364.49 261.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "30V 200mA Schottky diode, SOD-323F"
+			(at 364.49 261.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "41a494c6-6f8e-41d5-8cad-2bce40a6306b")
+		)
+		(pin "2"
+			(uuid "a6b12d3e-2be1-4080-9fe2-0edbea8da48b")
+		)
+		(instances
+			(project "TSALGreen_EM-X"
+				(path "/0ab75c7e-3e38-4ce1-bd0b-b6dba9ba9ceb"
+					(reference "D33")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3.3V")
 		(at 201.93 292.1 0)
 		(unit 1)
@@ -40857,28 +40641,28 @@
 			)
 		)
 		(pin "4"
-			(uuid "77c586c1-7808-49df-906a-f81cdb9ca142")
+			(uuid "77c586c1-7808-49df-906a-f81cdb9ca143")
 		)
 		(pin "8"
-			(uuid "f3c9caf5-79c5-4680-a93a-9039cfc3e518")
+			(uuid "f3c9caf5-79c5-4680-a93a-9039cfc3e519")
 		)
 		(pin "7"
-			(uuid "698a4e0d-0fb0-4aea-acd0-306fd18a29f4")
+			(uuid "698a4e0d-0fb0-4aea-acd0-306fd18a29f5")
 		)
 		(pin "5"
-			(uuid "b648f52e-da40-4315-8759-1e39dd0aef29")
+			(uuid "b648f52e-da40-4315-8759-1e39dd0aef2a")
 		)
 		(pin "3"
-			(uuid "a39620f2-60ce-46ff-b1ef-b29ea0d74fb9")
+			(uuid "a39620f2-60ce-46ff-b1ef-b29ea0d74fba")
 		)
 		(pin "6"
-			(uuid "c2b26333-c02e-4aab-a591-c291f5eaa107")
+			(uuid "c2b26333-c02e-4aab-a591-c291f5eaa108")
 		)
 		(pin "1"
-			(uuid "46500ccb-ddf4-4541-a41f-8f7167a8ea3f")
+			(uuid "46500ccb-ddf4-4541-a41f-8f7167a8ea40")
 		)
 		(pin "2"
-			(uuid "0d5e794b-e6cc-4571-8383-63e291839f72")
+			(uuid "0d5e794b-e6cc-4571-8383-63e291839f73")
 		)
 		(instances
 			(project "TSALGreen_EM-X"
@@ -41399,91 +41183,6 @@
 			(project "TSALGreen_EM-X"
 				(path "/0ab75c7e-3e38-4ce1-bd0b-b6dba9ba9ceb"
 					(reference "#PWR0184")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Diode:BAT54W")
-		(at 364.49 251.46 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "ecfcbe79-376c-43e2-8461-30da07430d75")
-		(property "Reference" "D28"
-			(at 356.616 247.65 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "BAT54W"
-			(at 356.87 249.174 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-323_SC-70"
-			(at 364.49 255.905 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/BAT54W_SER.pdf"
-			(at 364.49 251.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Schottky barrier diode, SOT-323"
-			(at 364.49 251.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "812c823e-dc98-4ba0-9d07-82b305f75df2")
-		)
-		(pin "3"
-			(uuid "743123d9-bbc4-4168-b204-1add31668b29")
-		)
-		(pin "2"
-			(uuid "9a5345df-35d3-4ac6-b7f8-2422add31112")
-		)
-		(instances
-			(project "TSALGreen_EM-X"
-				(path "/0ab75c7e-3e38-4ce1-bd0b-b6dba9ba9ceb"
-					(reference "D28")
 					(unit 1)
 				)
 			)
@@ -42240,28 +41939,28 @@
 			)
 		)
 		(pin "4"
-			(uuid "d0012586-b91b-4fc3-8d77-eceb2ab86778")
+			(uuid "d0012586-b91b-4fc3-8d77-eceb2ab8677a")
 		)
 		(pin "6"
-			(uuid "69d4a987-5956-4ed7-9d63-f9b9e0c0e0a3")
+			(uuid "69d4a987-5956-4ed7-9d63-f9b9e0c0e0a5")
 		)
 		(pin "7"
-			(uuid "75b6e7dc-5e38-4f3e-874a-1711c0a57927")
+			(uuid "75b6e7dc-5e38-4f3e-874a-1711c0a57929")
 		)
 		(pin "3"
-			(uuid "754ff607-210b-4f45-879e-9ca8401d33e6")
+			(uuid "754ff607-210b-4f45-879e-9ca8401d33e8")
 		)
 		(pin "5"
-			(uuid "68d85776-9340-43a5-bd25-6057ac82f330")
+			(uuid "68d85776-9340-43a5-bd25-6057ac82f332")
 		)
 		(pin "2"
-			(uuid "d8a59c63-e52e-47ee-8ca3-66f2044d40da")
+			(uuid "d8a59c63-e52e-47ee-8ca3-66f2044d40dc")
 		)
 		(pin "8"
-			(uuid "e7e8bc04-7e25-4fc6-82b0-8c2bf4507da2")
+			(uuid "e7e8bc04-7e25-4fc6-82b0-8c2bf4507da4")
 		)
 		(pin "1"
-			(uuid "ca41f0a4-e6c5-4634-a5dc-657b17c04e6f")
+			(uuid "ca41f0a4-e6c5-4634-a5dc-657b17c04e71")
 		)
 		(instances
 			(project "TSALGreen_EM-X"
@@ -42530,91 +42229,6 @@
 			(project "TSALGreen_EM-X"
 				(path "/0ab75c7e-3e38-4ce1-bd0b-b6dba9ba9ceb"
 					(reference "D13")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Diode:BAT54W")
-		(at 436.88 264.16 0)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "f39a7bf0-cd5e-41a7-834c-6db5605fd1b6")
-		(property "Reference" "D36"
-			(at 444.5 268.224 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "BAT54W"
-			(at 444.5 266.446 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-323_SC-70"
-			(at 436.88 259.715 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/BAT54W_SER.pdf"
-			(at 436.88 264.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Schottky barrier diode, SOT-323"
-			(at 436.88 264.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "3e5c6502-6c7e-4706-8886-33a93e45aa25")
-		)
-		(pin "3"
-			(uuid "faae93ad-87b2-48c5-a620-5cf98ea2144d")
-		)
-		(pin "2"
-			(uuid "d0dd7007-3969-4363-a960-619c750bbecb")
-		)
-		(instances
-			(project "TSALGreen_EM-X"
-				(path "/0ab75c7e-3e38-4ce1-bd0b-b6dba9ba9ceb"
-					(reference "D36")
 					(unit 1)
 				)
 			)
@@ -43487,28 +43101,28 @@
 			)
 		)
 		(pin "4"
-			(uuid "77c586c1-7808-49df-906a-f81cdb9ca142")
+			(uuid "77c586c1-7808-49df-906a-f81cdb9ca144")
 		)
 		(pin "8"
-			(uuid "f3c9caf5-79c5-4680-a93a-9039cfc3e518")
+			(uuid "f3c9caf5-79c5-4680-a93a-9039cfc3e51a")
 		)
 		(pin "7"
-			(uuid "698a4e0d-0fb0-4aea-acd0-306fd18a29f4")
+			(uuid "698a4e0d-0fb0-4aea-acd0-306fd18a29f6")
 		)
 		(pin "5"
-			(uuid "b648f52e-da40-4315-8759-1e39dd0aef29")
+			(uuid "b648f52e-da40-4315-8759-1e39dd0aef2b")
 		)
 		(pin "3"
-			(uuid "a39620f2-60ce-46ff-b1ef-b29ea0d74fb9")
+			(uuid "a39620f2-60ce-46ff-b1ef-b29ea0d74fbb")
 		)
 		(pin "6"
-			(uuid "c2b26333-c02e-4aab-a591-c291f5eaa107")
+			(uuid "c2b26333-c02e-4aab-a591-c291f5eaa109")
 		)
 		(pin "1"
-			(uuid "46500ccb-ddf4-4541-a41f-8f7167a8ea3f")
+			(uuid "46500ccb-ddf4-4541-a41f-8f7167a8ea41")
 		)
 		(pin "2"
-			(uuid "0d5e794b-e6cc-4571-8383-63e291839f72")
+			(uuid "0d5e794b-e6cc-4571-8383-63e291839f74")
 		)
 		(instances
 			(project "TSALGreen_EM-X"

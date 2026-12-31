@@ -39,9 +39,9 @@
         "other_text_thickness": 0.15,
         "other_text_upright": false,
         "pads": {
-          "drill": 3.5,
-          "height": 7.0,
-          "width": 7.0
+          "drill": 1.2,
+          "height": 1.7,
+          "width": 1.7
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
@@ -60,7 +60,7 @@
           "hatch_smoothing_level": 0,
           "hatch_smoothing_value": 0.1,
           "hatch_thickness": 1.0,
-          "min_clearance": 0.0,
+          "min_clearance": 0.5,
           "min_island_area": 10.0,
           "min_thickness": 0.25,
           "pad_connection": 1,
@@ -255,7 +255,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": "Andreu Balaguer"
+      "sch_revision": ""
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -504,7 +504,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "TSALGreen_EM-X.kicad_pro",
+    "filename": "TSALGreen_EM-X_1.0.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -605,7 +605,7 @@
           "group_by": true,
           "label": "Footprint",
           "name": "Footprint",
-          "show": true
+          "show": false
         },
         {
           "group_by": false,
@@ -644,7 +644,7 @@
           "show": false
         }
       ],
-      "filter_string": "F2",
+      "filter_string": "",
       "group_symbols": true,
       "include_excluded_from_bom": true,
       "name": "",
@@ -695,18 +695,18 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "TSALGreen_EM-X.kicad_sch",
-        "name": "TSALGreen_EM-X",
-        "uuid": "0ab75c7e-3e38-4ce1-bd0b-b6dba9ba9ceb"
+        "filename": "TSALGreen_EM-X_1.0.kicad_sch",
+        "name": "TSALGreen_EM-X_1.0",
+        "uuid": "00000000-0000-0000-0000-000000000000"
       }
     ],
-    "used_designators": "D15-17,D19,D21-39,D41-45,D52-64,#PWR1-4,#PWR104,#PWR157,#PWR159,#PWR161,#PWR174,#PWR176-177,#PWR179-180,#PWR204-232,C11,C22-32,R38-59,U2,U9-11,U13-14,F2-3",
+    "used_designators": "",
     "variants": []
   },
   "sheets": [
     [
       "0ab75c7e-3e38-4ce1-bd0b-b6dba9ba9ceb",
-      "TSALGreen_EM-X"
+      "Root"
     ]
   ],
   "text_variables": {},
